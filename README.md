@@ -1,8 +1,10 @@
 # CEO-dados
 
-Dados públicos de atualização do app **CEO Style Barber**: o arquivo
-`versao.json` que o card "Nova atualização" lê ao abrir o app e as
-Releases com o APK instalável (`CEOStyleBarber.apk`, nome fixo).
+Dados públicos de atualização do aplicativo CEO Style Barber.
 
-O código-fonte fica no repositório privado `CEO-Barber`. Aqui não há
-segredo nenhum: só o APK público e o JSON de versão.
+- `versao.json` — versão mais recente; o app consulta este arquivo
+  ao abrir (se o aviso estiver ligado) e pelo menu de três pontos.
+- Releases — APK de cada versão, para download e instalação por cima.
+
+O código do aplicativo fica em repositório privado. Aqui só vão
+dados públicos de atualização, nenhum dado de clientes.
