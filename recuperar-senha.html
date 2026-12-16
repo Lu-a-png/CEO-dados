@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recuperar senha — CEO Style Barber</title>
+<style>body{margin:0;background:#0b0b0d;color:#e8ecf1;font-family:Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}
+.card{max-width:440px;width:100%;background:#141417;border-radius:16px;overflow:hidden}
+.stripes{height:8px;background:repeating-linear-gradient(45deg,#c8102e 0 14px,#fff 14px 28px,#0b3d91 28px 42px)}
+.inner{padding:28px}img{width:100%;border-radius:8px}
+input{width:100%;padding:14px;margin:8px 0;border-radius:10px;border:1px solid #333;background:#0b0b0d;color:#fff;box-sizing:border-box;font-size:16px}
+button{width:100%;padding:14px;border:0;border-radius:999px;background:#0b63ce;color:#fff;font-size:16px;font-weight:bold}
+#msg{margin-top:14px;line-height:1.5}</style></head><body>
+<div class="card"><div class="stripes"></div><div class="inner">
+<img src="logo-faixa.jpg" alt="CEO Style Barber">
+<h2>Crie uma nova senha</h2>
+<p>Digite a nova senha da sua conta e toque em salvar. Depois volte ao aplicativo e entre com ela.</p>
+<input id="p1" type="password" placeholder="Nova senha (mínimo 6 caracteres)">
+<input id="p2" type="password" placeholder="Repita a nova senha">
+<button id="btn">Salvar nova senha</button>
+<div id="msg"></div></div><div class="stripes"></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const sb = supabase.createClient("https://zvgnfjnktxfmwzgzxgpk.supabase.co", "sb_publishable_nhVD68L7nLJMVCt8lHt9Cw_h8w2P8Ko");
+const msg = document.getElementById('msg');
+document.getElementById('btn').onclick = async () => {
+  const p1 = document.getElementById('p1').value, p2 = document.getElementById('p2').value;
+  if (p1.length < 6) { msg.textContent = 'A senha precisa de pelo menos 6 caracteres.'; return; }
+  if (p1 !== p2) { msg.textContent = 'As senhas não conferem.'; return; }
+  msg.textContent = 'Salvando...';
+  const { error } = await sb.auth.updateUser({ password: p1 });
+  msg.textContent = error ? ('Não foi possível salvar: ' + error.message + ' Peça um novo link no aplicativo.') : 'Senha alterada! Volte ao aplicativo e entre com a nova senha.';
+};
+</script></body></html>
