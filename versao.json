@@ -2,6 +2,6 @@
   "version_code": 12,
   "version_name": "0.3.0",
   "apk_url": "https://github.com/Lu-a-png/CEO-dados/releases/download/v0.3.0/CEO-Style-Barber-0.3.0.apk",
-  "notes": "",
+  "notes": "Sprint 1: tela de abertura com a logo, erro amigável quando ficar sem internet e e-mail de recuperar senha padronizado.",
   "mandatory": false
 }
