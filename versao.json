@@ -1,1 +1,7 @@
-{"versao":"0.2.9","versionCode":11,"notas":"Atualização pelo CEO-dados.","apk":"https://github.com/Lu-a-png/CEO-dados/releases/download/v0.2.9/CEO-Style-Barber-0.2.9.apk"}
+{
+  "version_code": 11,
+  "version_name": "0.2.9",
+  "apk_url": "https://github.com/Lu-a-png/CEO-dados/releases/download/v0.2.9/CEO-Style-Barber-0.2.9.apk",
+  "notes": "",
+  "mandatory": false
+}
