@@ -1,0 +1,22 @@
+{
+  "name": "CEO Style Barber",
+  "short_name": "CEO Barber",
+  "description": "Gestão da barbearia para administrador, colaboradores e clientes.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "assets/assets/icone-app-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <base href="/CEO-dados/app/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="CEO Style Barber — gestão da barbearia para administrador, colaboradores e clientes.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- iPhone/iPad: abrir em tela cheia a partir da tela de início. -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="CEO Barber">
+  <link rel="apple-touch-icon" href="assets/assets/icone-app-1024.png">
+
+  <link rel="icon" type="image/png" href="assets/assets/icone-app-1024.png">
+  <title>CEO Style Barber</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      color: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    #loading {
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      text-align: center;
+      padding: 24px;
+      box-sizing: border-box;
+    }
+    #loading img {
+      width: min(180px, 52vw);
+      height: auto;
+      border-radius: 24px;
+    }
+    #loading strong {
+      font-size: 20px;
+      letter-spacing: .04em;
+    }
+    #loading span {
+      color: #c9d4e3;
+      font-size: 14px;
+    }
+    .spinner {
+      width: 34px;
+      height: 34px;
+      border: 4px solid rgba(255,255,255,.22);
+      border-top-color: #0b63ce;
+      border-radius: 50%;
+      animation: spin .8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div id="loading" aria-live="polite">
+    <img src="assets/assets/icone-app-1024.png" alt="CEO Style Barber">
+    <strong>CEO Style Barber</strong>
+    <div class="spinner" aria-hidden="true"></div>
+    <span>Carregando...</span>
+  </div>
+
+  <script>
+    // Guarda a casca do app para abrir mesmo sem internet depois do
+    // primeiro acesso. Dados do Supabase continuam vindo da rede e a
+    // fila offline do próprio app cuida dos atendimentos pendentes.
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('pwa_service_worker.js', { scope: './' })
+          .catch(function () { /* Sem service worker, abre online normalmente. */ });
+      });
+    }
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
