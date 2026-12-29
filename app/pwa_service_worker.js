@@ -5,7 +5,7 @@
 // offline depois do primeiro acesso. Só guarda arquivos do próprio
 // endereço da PWA. Chamadas ao Supabase e outros domínios passam
 // direto, sem cache, para não guardar dado de conta no service worker.
-const CACHE_NAME = 'ceo-style-barber-pwa-v0.3.8';
+const CACHE_NAME = 'ceo-style-barber-pwa-v0.3.9';
 const APP_SHELL = [
   './',
   './index.html',
