@@ -10572,7 +10572,7 @@ this.a=b},
 aaz:function aaz(){var _=this
 _.w=0
 _.x=!0
-_.y="0.4.0"
+_.y="0.4.1"
 _.d=$
 _.c=_.a=null},
 aUv:function aUv(a){this.a=a},
@@ -38059,7 +38059,7 @@ case 1:return A.p(q,r)}})
 return A.q($async$bbN,r)},
 ak7(){var s=0,r=A.r(t.nF),q
 var $async$ak7=A.t(function(a,b){if(a===1)return A.o(b,r)
-for(;;)switch(s){case 0:q=new A.adc(22,"0.4.0")
+for(;;)switch(s){case 0:q=new A.adc(23,"0.4.1")
 s=1
 break
 case 1:return A.p(q,r)}})
@@ -62219,37 +62219,38 @@ return A.q($async$As,r)},
 vU(a){return this.aHx(a)},
 aHx(a){var s=0,r=A.r(t.H),q,p=2,o=[],n=[],m=this,l,k,j,i,h,g,f,e,d
 var $async$vU=A.t(function(b,c){if(b===1){o.push(c)
-s=p}for(;;)switch(s){case 0:e=A.bbL(m.w.a.a)
-if(e==null){m.GZ("Digite um c\xf3digo de resgate.")
+s=p}for(;;)switch(s){case 0:if(m.x){s=1
+break}l=A.bbL(m.w.a.a)
+if(l==null){m.GZ("Digite um c\xf3digo de resgate.")
 s=1
 break}m.L(new A.aZt(m))
 p=4
-if(a){A:{l=A.bFr(e)
-h={}
-h.a=null
-g=l instanceof A.X8
-if(g)h.a=B.ahE
-if(g){m.L(new A.aZu(h,m))
-break A}k=null
-h=l instanceof A.G_
-if(h)k=l.a
-if(h)m.GZ(k)}n=[1]
+if(a){A:{k=A.bFr(l)
+g={}
+g.a=null
+f=k instanceof A.X8
+if(f)g.a=B.ahE
+if(f){m.L(new A.aZu(g,m))
+break A}j=null
+g=k instanceof A.G_
+if(g)j=k.a
+if(g)m.GZ(j)}n=[1]
 s=5
-break}h=$.bf().b
-h===$&&A.a()
-g=t.z
+break}g=$.bf().b
+g===$&&A.a()
+f=t.z
 s=7
-return A.j(h.jh("validate_redemption",A.a4(["p_code",e],t.N,g),g),$async$vU)
-case 7:j=c
-m.L(new A.aZv(m,j))
+return A.j(g.jh("validate_redemption",A.a4(["p_code",l],t.N,f),f),$async$vU)
+case 7:i=c
+m.L(new A.aZv(m,i))
 n.push(6)
 s=5
 break
 case 4:p=3
 d=o.pop()
-h=A.T(d)
-if(h instanceof A.en){i=h
-m.GZ(i.a)}else m.GZ("N\xe3o foi poss\xedvel validar agora. Verifique a conex\xe3o.")
+g=A.T(d)
+if(g instanceof A.en){h=g
+m.GZ(h.a)}else m.GZ("N\xe3o foi poss\xedvel validar agora. Verifique a conex\xe3o.")
 n.push(6)
 s=5
 break
