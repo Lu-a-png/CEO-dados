@@ -5,7 +5,7 @@
 // offline depois do primeiro acesso. Só guarda arquivos do próprio
 // endereço da PWA. Chamadas ao Supabase e outros domínios passam
 // direto, sem cache, para não guardar dado de conta no service worker.
-const CACHE_NAME = 'ceo-style-barber-pwa-v0.4.2';
+const CACHE_NAME = 'ceo-style-barber-pwa-v0.4.3';
 const APP_SHELL = [
   './',
   './index.html',
@@ -63,6 +63,52 @@ self.addEventListener('fetch', (event) => {
           if (shell) return shell;
         }
         throw new Error('Sem conexão e sem cópia local deste arquivo.');
+      })
+  );
+});
+
+// Push da PWA (preparado; só recebe quando o app Web do Firebase +
+// VAPID estiverem configurados — ver docs/PUSH-FIREBASE.md).
+// Este é o MESMO service worker do cache offline de propósito:
+// dois SWs no mesmo escopo se substituiriam. O Flutter registra
+// este arquivo como serviceWorkerScriptPath do FCM web.
+self.addEventListener('push', (event) => {
+  let payload = {};
+  try {
+    payload = event.data ? event.data.json() : {};
+  } catch (_) {
+    payload = {};
+  }
+  const notification = payload.notification || {};
+  const data = payload.data || {};
+  const title = notification.title || 'CEO Style Barber';
+  const body = notification.body || '';
+  event.waitUntil(
+    self.registration.showNotification(title, {
+      body,
+      icon: './assets/assets/icone-app-1024.png',
+      data,
+    })
+  );
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const data = event.notification.data || {};
+  const target = new URL('./', self.location.href);
+  if (data.type) target.searchParams.set('push_type', data.type);
+  if (data.id) target.searchParams.set('push_id', data.id);
+  event.waitUntil(
+    self.clients
+      .matchAll({ type: 'window', includeUncontrolled: true })
+      .then((clients) => {
+        for (const client of clients) {
+          if ('focus' in client) {
+            client.navigate(target.href).catch(() => undefined);
+            return client.focus();
+          }
+        }
+        return self.clients.openWindow(target.href);
       })
   );
 });

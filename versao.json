@@ -1,7 +1,7 @@
 {
-  "version_code": 24,
-  "version_name": "0.4.2",
-  "apk_url": "https://github.com/Lu-a-png/CEO-dados/releases/download/v0.4.2/CEO-Style-Barber-0.4.2.apk",
-  "notes": "",
+  "version_code": 25,
+  "version_name": "0.4.3",
+  "apk_url": "https://github.com/Lu-a-png/CEO-dados/releases/download/v0.4.3/CEO-Style-Barber-0.4.3.apk",
+  "notes": "Notificações push: avisos de sorteio novo, resultado do sorteio e resgate confirmado. A permissão é pedida depois do login e pode ser ativada em Opções da conta > Notificações.",
   "mandatory": false
 }
