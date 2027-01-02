@@ -1,7 +1,7 @@
 {
-  "version_code": 27,
-  "version_name": "0.4.5",
-  "apk_url": "https://github.com/Lu-a-png/CEO-dados/releases/download/v0.4.5/CEO-Style-Barber-0.4.5.apk",
-  "notes": "Novidades desta versão:\n• Cartão fidelidade do cliente com carimbos e código QR próprio.\n• Agora você define a regra dos carimbos e as recompensas, com limite de carimbo por dia para evitar abuso.\n• Agora o sorteio pode exigir visitas mínimas e gasto mínimo, e mostra para o cliente quanto falta para participar.\n• Telas de Início, Financeiro e Relatórios com o lucro líquido em destaque e a conta aberta: vendas menos despesas menos comissões.\n• Estoque mostrando o que acabou, o que está acabando e a quantidade em destaque.\n• Contas conferidas: comissão, lucro, ticket médio e relatórios batendo entre tela, planilha e PDF.\n• Despesa recorrente entra sozinha no mês, sem precisar lançar de novo.\n• Campo de desconto e demais campos de número mais fáceis de digitar, sem valor estranho.\nRealizado melhorias internas.",
+  "version_code": 28,
+  "version_name": "0.4.6",
+  "apk_url": "https://github.com/Lu-a-png/CEO-dados/releases/download/v0.4.6/CEO-Style-Barber-0.4.6.apk",
+  "notes": "Novidades desta versão:\n• Nova aba Crescer para o administrador: meta de faturamento do mês com projeção, campanha push para os clientes e avaliação da equipe.\n• Campanha push com público escolhido (todos, clientes sumidos ou aniversariantes do mês), modelos prontos de datas e limite semanal para não virar spam.\n• Cliente avalia o atendimento com estrelas; a média por colaborador fica só para o administrador.\n• Alerta de estoque mínimo: aviso único quando o produto atinge o mínimo, até repor.\n• Aplicativo mais leve para baixar, sem mudar a leitura de QR.\nRealizado melhorias internas.",
   "mandatory": false
 }
